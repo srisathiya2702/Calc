@@ -6,14 +6,12 @@ function clearDisplay()
 {
     document.getElementById('display').value = "";
 }
-function deleteNumber()
+function operator(op)
 {
-    var ans = document.getElementById('display').value;
-    document.getElementById('display').value = ans.substring(0, ans.length - 1);
+    document.getElementById('display').value += op;
 }
 function calculateResult()
 {
     var exp = document.getElementById('display').value;
-    var ans = eval(exp);
-    document.getElementById('display').value = ans;
+    document.getElementById('display').value = eval(exp);
 }
