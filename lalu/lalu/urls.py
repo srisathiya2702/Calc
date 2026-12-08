@@ -1,5 +1,5 @@
 """
-URL configuration for sri project.
+URL configuration for lalu project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/6.1/topics/http/urls/
